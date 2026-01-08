@@ -1,0 +1,119 @@
+{
+  "agent_name": "Architecture & Cost Agent",
+  "agent_id": "695fa04e5e0239738a835e63",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes problem statements and returns architecture recommendations with detailed cost breakdown including agent counts, sessions, knowledge bases, tools, and itemized monthly costs",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "architecture": {
+        "type": "string",
+        "agentCount": "number",
+        "description": "string",
+        "reasoning": "string"
+      },
+      "components": {
+        "agents": "number",
+        "sessions": "number",
+        "knowledgeBases": "number",
+        "tools": [
+          "any"
+        ],
+        "raiEnabled": "boolean",
+        "memoryEnabled": "boolean"
+      },
+      "tokenEstimate": {
+        "inputTokensPerQuery": "number",
+        "outputTokensPerQuery": "number"
+      },
+      "costs": {
+        "agentCost": "number",
+        "sessionCost": "number",
+        "knowledgeBaseCost": "number",
+        "toolCost": "number",
+        "raiCost": "number",
+        "memoryCost": "number",
+        "totalMonthly": "number"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "architecture": {
+        "type": "single",
+        "agentCount": 1,
+        "description": "A single agent architecture is suitable for analyzing sample data for testing purposes. The agent will handle the data analysis tasks, making this setup simple and cost-effective.",
+        "reasoning": "The problem statement involves analyzing sample data for testing. This is a straightforward operation that does not require delegation, orchestration, or management of multiple agents. A single agent can efficiently manage and execute the required analysis functions."
+      },
+      "components": {
+        "agents": 1,
+        "sessions": 300,
+        "knowledgeBases": 0,
+        "tools": [],
+        "raiEnabled": false,
+        "memoryEnabled": false
+      },
+      "tokenEstimate": {
+        "inputTokensPerQuery": 400,
+        "outputTokensPerQuery": 200
+      },
+      "costs": {
+        "agentCost": 20.0,
+        "sessionCost": 0.0,
+        "knowledgeBaseCost": 0.0,
+        "toolCost": 0.0,
+        "raiCost": 0.0,
+        "memoryCost": 0.0,
+        "totalMonthly": 20.0
+      }
+    },
+    "metadata": {
+      "agent_name": "Architecture & Cost Agent",
+      "timestamp": "2024-06-14T17:45:57Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T12:17:32.773561",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "architecture": {
+        "type": "single",
+        "agentCount": 1,
+        "description": "A single agent architecture is suitable for analyzing sample data for testing purposes. The agent will handle the data analysis tasks, making this setup simple and cost-effective.",
+        "reasoning": "The problem statement involves analyzing sample data for testing. This is a straightforward operation that does not require delegation, orchestration, or management of multiple agents. A single agent can efficiently manage and execute the required analysis functions."
+      },
+      "components": {
+        "agents": 1,
+        "sessions": 300,
+        "knowledgeBases": 0,
+        "tools": [],
+        "raiEnabled": false,
+        "memoryEnabled": false
+      },
+      "tokenEstimate": {
+        "inputTokensPerQuery": 400,
+        "outputTokensPerQuery": 200
+      },
+      "costs": {
+        "agentCost": 20.0,
+        "sessionCost": 0.0,
+        "knowledgeBaseCost": 0.0,
+        "toolCost": 0.0,
+        "raiCost": 0.0,
+        "memoryCost": 0.0,
+        "totalMonthly": 20.0
+      }
+    },
+    "metadata": {
+      "agent_name": "Architecture & Cost Agent",
+      "timestamp": "2024-06-14T17:45:57Z"
+    }
+  }
+}
